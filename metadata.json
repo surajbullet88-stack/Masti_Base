@@ -1,0 +1,6 @@
+{
+  "name": "MastiBase",
+  "description": "MastiBase is a high-performance cloud media storage and management platform for videos and images with lightning-fast REST API delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
